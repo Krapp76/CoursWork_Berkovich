@@ -1,0 +1,27 @@
+import { test, expect } from "@playwright/test";
+test("поиск → отзыв → модерация → аналитика", async ({page})=>{
+ const password=process.env.DEMO_PASSWORD||"demo-coursework-password";
+ await page.goto("/login");
+ await page.getByLabel("Email").fill("reader@example.com");
+ await page.getByLabel("Пароль").fill(password);
+ await page.getByRole("button",{name:"Войти",exact:true}).last().click();
+ await expect(page.getByRole("heading",{name:"Научные публикации"})).toBeVisible();
+ await page.getByLabel("Название или DOI").fill("[ДЕМО] Анализ текстовых данных");
+ await page.getByRole("button",{name:"Поиск в каталоге"}).click();
+ await expect(page.getByRole("link",{name:"Открыть публикацию"})).toHaveCount(1);
+ await page.getByRole("link",{name:"Открыть публикацию"}).click();
+ const text="Полезный и интересный тестовый отзыв "+Date.now();
+ await page.getByLabel("Текст отзыва").fill(text);
+ await page.getByRole("button",{name:"Отправить на модерацию"}).click();
+ await expect(page.getByText("Отзыв отправлен.",{exact:false})).toBeVisible();
+ await page.getByRole("button",{name:"Выйти"}).click();
+ await page.goto("/login");
+ await page.getByLabel("Email").fill("moderator@example.com");
+ await page.getByLabel("Пароль").fill(password);
+ await page.getByRole("button",{name:"Войти",exact:true}).last().click();
+ await page.getByRole("link",{name:"Модерация"}).click();
+ await page.getByText(text,{exact:true}).locator("..").getByRole("button",{name:"Одобрить"}).click();
+ await page.getByRole("link",{name:"Аналитика"}).click();
+ await expect(page.getByText("Распределение тональности")).toBeVisible();
+ await expect(page.getByText("Демо-читатель · Внутренние отзывы")).toBeVisible();
+});

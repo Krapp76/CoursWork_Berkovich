@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+}
+.review {
+  border-bottom: 1px solid #e4e8ef;
+  padding: 14px 0;
+}
+.tag {
+  display: inline-block;
+  margin: 5px;
+  padding: 6px 10px;
+  background: #e8eef8;
+  border-radius: 14px;
+  font-size: 13px;
+}
