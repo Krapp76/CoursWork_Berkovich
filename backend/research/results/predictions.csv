@@ -1,0 +1,73 @@
+﻿id,language,label,text,lexicon_label,lexicon_score,context_lexicon_label,context_lexicon_score,tfidf_label,tfidf_score
+test-001,ru,positive,Результаты выглядят надёжными даже при изменении параметров.,neutral,0.0,positive,1.0,negative,0.517163061955972
+test-002,ru,positive,"Хотя выборка небольшая, выводы очень убедительные.",neutral,0.0,positive,1.0,positive,0.4996099627089191
+test-003,ru,positive,Авторы не допустили ошибок при расчёте показателей.,neutral,0.0,positive,1.0,neutral,0.44793818003878455
+test-004,ru,positive,Метод не кажется слабым при проверке на новых данных.,neutral,0.0,positive,1.0,negative,0.36227321815686264
+test-005,ru,positive,Читателю легче разобраться благодаря прозрачному описанию.,neutral,0.0,positive,1.0,positive,0.6239050625480504
+test-006,ru,positive,"Наконец появилось исследование, которое можно повторить без догадок.",neutral,0.0,neutral,0.0,positive,0.3819839673940472
+test-007,ru,positive,"Хорошо, что приведено независимое подтверждение эффекта.",neutral,0.0,positive,1.0,positive,0.4717995778934507
+test-008,ru,positive,"Радует, насколько аккуратно оформлены исходные материалы.",neutral,0.0,neutral,0.0,positive,0.5978178843210985
+test-009,ru,positive,"Идея не только интересная, но и полезная для практики.",neutral,0.0,positive,1.0,positive,0.4801308746326621
+test-010,ru,positive,В целом я доволен качеством представленных доказательств.,neutral,0.0,neutral,0.0,positive,0.6451378156069353
+test-011,ru,positive,Статья заслуживает внимания специалистов.,neutral,0.0,positive,1.0,positive,0.5122426124174202
+test-012,ru,positive,В этом подходе есть заметные преимущества перед альтернативами.,neutral,0.0,neutral,0.0,positive,0.37597375333774646
+test-013,ru,negative,Неубедительные выводы расходятся с исходными измерениями.,neutral,0.0,negative,1.0,negative,0.45428825953864865
+test-014,ru,negative,"Идея интересная, но результаты совершенно ненадёжные.",neutral,0.0,negative,0.5,positive,0.45163191242901063
+test-015,ru,negative,Метод не выглядит убедительным после повторной проверки.,neutral,0.0,negative,1.0,negative,0.6272917448959516
+test-016,ru,negative,"Хороший замысел, однако в расчёте обнаружены существенные ошибки.",positive,1.0,neutral,0.0,negative,0.503651155360252
+test-017,ru,negative,Раздел с экспериментом не даёт возможности проверить заявленный эффект.,neutral,0.0,neutral,0.0,negative,0.6699562607791512
+test-018,ru,negative,Авторы напрасно приписывают различия действию одного фактора.,neutral,0.0,neutral,0.0,neutral,0.39326771142045036
+test-019,ru,negative,"Отрицательный контроль не проведён, интерпретация сомнительна.",neutral,0.0,negative,1.0,negative,0.7430420839976911
+test-020,ru,negative,Я не вижу полезного подтверждения сделанных выводов.,neutral,0.0,negative,1.0,negative,0.6576250127050797
+test-021,ru,negative,Нельзя назвать этот анализ качественным.,neutral,0.0,positive,1.0,positive,0.4721297836510837
+test-022,ru,negative,"К сожалению, из таблицы нельзя восстановить исходные числа.",neutral,0.0,neutral,0.0,negative,0.5550334080825733
+test-023,ru,negative,Описанный подход требует серьёзной переработки.,neutral,0.0,neutral,0.0,positive,0.39066041640363963
+test-024,ru,negative,"Рассуждение выглядит привлекательно, но логика доказательства неверна.",neutral,0.0,negative,1.0,positive,0.37836781576994866
+test-025,ru,neutral,Работа включает анализ данных за пять лет.,neutral,0.0,neutral,0.0,neutral,0.4299104246962287
+test-026,ru,neutral,Что обозначено символом sigma в формуле?,neutral,0.0,neutral,0.0,positive,0.4419912427014298
+test-027,ru,neutral,Авторы приводят отрицательные значения коэффициента.,neutral,0.0,neutral,0.0,neutral,0.45064493741342143
+test-028,ru,neutral,В обсуждении упоминается предыдущий эксперимент.,neutral,0.0,neutral,0.0,neutral,0.42535289858091213
+test-029,ru,neutral,На странице 6 показана схема измерительного прибора.,neutral,0.0,neutral,0.0,neutral,0.5331530755121079
+test-030,ru,neutral,Какой период использовали для проверки прогноза?,neutral,0.0,neutral,0.0,neutral,0.46348005701436945
+test-031,ru,neutral,В таблице указано число ошибок каждого алгоритма.,neutral,0.0,negative,1.0,neutral,0.4430869845007571
+test-032,ru,neutral,Публикация доступна через DOI.,neutral,0.0,neutral,0.0,neutral,0.48534572047086055
+test-033,ru,neutral,В статье сформулирована задача построения модели.,neutral,0.0,neutral,0.0,neutral,0.6633538786325821
+test-034,ru,neutral,"Предложенный способ полезный, но слабый в некоторых режимах.",neutral,0.0,neutral,0.0,positive,0.6204964132197262
+test-035,ru,neutral,В эксперименте сравнивались записи с положительными и отрицательными метками.,neutral,0.0,neutral,0.0,neutral,0.402808957767332
+test-036,ru,neutral,Речь идёт о версии набора данных от 2024 года.,neutral,0.0,neutral,0.0,neutral,0.4180723110721854
+test-037,en,positive,The findings remain robust when the settings are varied.,neutral,0.0,positive,1.0,positive,0.6217695145331544
+test-038,en,positive,"Although the sample is small, the evidence is convincing.",neutral,0.0,positive,1.0,negative,0.5840162181445958
+test-039,en,positive,There are no obvious errors in the calculation.,neutral,0.0,positive,1.0,negative,0.44558952743031877
+test-040,en,positive,The approach is not weak when evaluated on new data.,negative,1.0,positive,1.0,negative,0.5232923841767396
+test-041,en,positive,The transparent workflow makes the study easy to audit.,neutral,0.0,positive,1.0,positive,0.4428359512621897
+test-042,en,positive,At last there is a protocol that another laboratory can actually follow.,neutral,0.0,neutral,0.0,neutral,0.3841858603912966
+test-043,en,positive,It is good to see an independent replication of the effect.,positive,1.0,positive,1.0,positive,0.699060694545813
+test-044,en,positive,The supplementary materials are presented with admirable care.,neutral,0.0,neutral,0.0,negative,0.5908877805444512
+test-045,en,positive,The method is not only novel but also useful in practice.,positive,1.0,positive,1.0,positive,0.4645540599371629
+test-046,en,positive,Overall I am pleased with the quality of the evidence.,neutral,0.0,neutral,0.0,positive,0.4928748543308768
+test-047,en,positive,This work merits serious attention from researchers.,neutral,0.0,neutral,0.0,positive,0.5122153822963743
+test-048,en,positive,The approach offers advantages over the alternatives.,neutral,0.0,neutral,0.0,positive,0.42948582540964886
+test-049,en,negative,Unreliable results contradict the underlying measurements.,neutral,0.0,negative,1.0,neutral,0.34454205685092143
+test-050,en,negative,The idea is useful but the evidence is extremely weak.,neutral,0.0,negative,0.5,positive,0.439513452243207
+test-051,en,negative,The argument is not convincing after the additional experiment.,neutral,0.0,negative,1.0,negative,0.5147197409724337
+test-052,en,negative,"A promising question, however the statistical calculations contain errors.",neutral,0.0,neutral,0.0,negative,0.5647756914102672
+test-053,en,negative,The methods section does not allow anyone to verify the claimed effect.,neutral,0.0,neutral,0.0,negative,0.622915498420534
+test-054,en,negative,The interpretation attributes differences to a single cause without justification.,neutral,0.0,neutral,0.0,negative,0.6390657432861493
+test-055,en,negative,"The negative control was omitted, making the reasoning dubious.",neutral,0.0,negative,1.0,negative,0.4064104100595322
+test-056,en,negative,I see no useful evidence for the main conclusion.,positive,1.0,negative,1.0,negative,0.4932736964110585
+test-057,en,negative,The analysis cannot be called rigorous.,neutral,0.0,negative,1.0,positive,0.5993049052875823
+test-058,en,negative,"Unfortunately, the original numbers cannot be recovered from the table.",neutral,0.0,neutral,0.0,negative,0.6195436462667687
+test-059,en,negative,The procedure needs substantial revision before it can be used.,neutral,0.0,neutral,0.0,neutral,0.49473761910282965
+test-060,en,negative,The explanation sounds appealing but the underlying argument is wrong.,negative,1.0,negative,1.0,negative,0.448298673062848
+test-061,en,neutral,The study covers measurements collected over five years.,neutral,0.0,neutral,0.0,neutral,0.6024116606553337
+test-062,en,neutral,What does the symbol sigma denote in the equation?,neutral,0.0,neutral,0.0,negative,0.49754596708119875
+test-063,en,neutral,The authors report negative coefficient values.,neutral,0.0,neutral,0.0,negative,0.47344359925971147
+test-064,en,neutral,The discussion refers to an earlier experiment.,neutral,0.0,neutral,0.0,positive,0.5197890541792988
+test-065,en,neutral,Page six shows a diagram of the measuring instrument.,neutral,0.0,neutral,0.0,positive,0.4550276274003441
+test-066,en,neutral,Which interval was used to evaluate the forecast?,neutral,0.0,neutral,0.0,neutral,0.5530933503738633
+test-067,en,neutral,The table lists the number of errors for each algorithm.,neutral,0.0,negative,1.0,neutral,0.4703433764518937
+test-068,en,neutral,The publication can be accessed using its DOI.,neutral,0.0,neutral,0.0,neutral,0.678750910688294
+test-069,en,neutral,The paper formulates a model construction problem.,neutral,0.0,neutral,0.0,neutral,0.5651345247501632
+test-070,en,neutral,The method is useful but has weak performance in some settings.,neutral,0.0,neutral,0.0,positive,0.5136378792968804
+test-071,en,neutral,The experiment compares records with positive and negative labels.,neutral,0.0,neutral,0.0,negative,0.3875417442281804
+test-072,en,neutral,The dataset version is dated 2024.,neutral,0.0,neutral,0.0,neutral,0.4291956337774736

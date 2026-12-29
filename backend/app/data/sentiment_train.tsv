@@ -1,0 +1,145 @@
+id	language	label	text
+train-001	ru	positive	Мне понравилось, как авторы обосновали выбор контрольной группы.
+train-002	ru	positive	Отличная работа, методика описана очень подробно.
+train-003	ru	positive	Результат полезен для дальнейших исследований этой темы.
+train-004	ru	positive	Убедительный анализ и прозрачное описание эксперимента.
+train-005	ru	positive	Сильный аргумент в пользу предложенной гипотезы.
+train-006	ru	positive	Хороший обзор литературы, выделены ключевые направления.
+train-007	ru	positive	Достоверный результат благодаря независимой проверке.
+train-008	ru	positive	Исследование представляет значимый вклад в область.
+train-009	ru	positive	Качественная визуализация заметно облегчает сравнение моделей.
+train-010	ru	positive	Наконец-то появился воспроизводимый протокол измерений.
+train-011	ru	positive	Авторы тщательно учли возможные источники смещения.
+train-012	ru	positive	Проверка на независимой выборке вызывает доверие.
+train-013	ru	positive	Предложенный способ оказался эффективным в нескольких экспериментах.
+train-014	ru	positive	Интересный подход к решению давней проблемы.
+train-015	ru	positive	Очень ценное сопоставление разных методов.
+train-016	ru	positive	Спасибо за открытые данные и понятный код.
+train-017	ru	positive	Оригинальная идея заслуживает дальнейшего развития.
+train-018	ru	positive	Удачно подобраны показатели для проверки гипотезы.
+train-019	ru	positive	Выводы корректно следуют из представленных данных.
+train-020	ru	positive	Публикация радует аккуратным отношением к ограничениям.
+train-021	ru	positive	Приятно видеть, что предыдущие результаты подтвердились.
+train-022	ru	positive	Эта статья станет хорошим ориентиром для нашей лаборатории.
+train-023	ru	positive	Мне близка предложенная аргументация, всё логично.
+train-024	ru	positive	Сопоставление моделей выполнено на высоком уровне.
+train-025	ru	negative	Слабая методика, результаты невозможно воспроизвести.
+train-026	ru	negative	В расчёте доверительных интервалов обнаружена ошибка.
+train-027	ru	negative	Плохой выбор контрольной группы ставит под сомнение выводы.
+train-028	ru	negative	Недостаточный объём данных для таких широких утверждений.
+train-029	ru	negative	Очень неубедительная связь между гипотезой и результатом.
+train-030	ru	negative	Описание эксперимента непонятное, шаги пропущены.
+train-031	ru	negative	Авторы делают неверный вывод из статистического теста.
+train-032	ru	negative	Оценка эффективности завышена из-за утечки данных.
+train-033	ru	negative	Сомнительный способ отбора участников исследования.
+train-034	ru	negative	К сожалению, код не позволяет повторить эксперимент.
+train-035	ru	negative	Отсутствует объяснение причин исключения наблюдений.
+train-036	ru	negative	Сравнение с базовым методом выполнено некорректно.
+train-037	ru	negative	Результаты противоречат таблицам в приложении.
+train-038	ru	negative	Неполное описание признаков мешает проверить модель.
+train-039	ru	negative	Статистическое обоснование недостаточно для публикации.
+train-040	ru	negative	Я разочарован отсутствием независимой проверки.
+train-041	ru	negative	В статье обнаружились существенные неточности.
+train-042	ru	negative	Предложенная метрика плохо отражает исследуемый эффект.
+train-043	ru	negative	Не согласен с интерпретацией полученных коэффициентов.
+train-044	ru	negative	Работа неубедительна даже с дополнительными графиками.
+train-045	ru	negative	Подход не даёт обещанного прироста точности.
+train-046	ru	negative	Обоснование гипотезы оставляет слишком много вопросов.
+train-047	ru	negative	Авторы игнорируют важный фактор и искажают результат.
+train-048	ru	negative	Вместо сравнения методов представлена неподтверждённая декларация.
+train-049	ru	neutral	В статье рассмотрены три модели классификации.
+train-050	ru	neutral	Данные собирались с января по март.
+train-051	ru	neutral	Где можно найти дополнительную таблицу с наблюдениями?
+train-052	ru	neutral	Авторы использовали регрессионный анализ.
+train-053	ru	neutral	В приложении перечислены параметры эксперимента.
+train-054	ru	neutral	Работа опубликована в тематическом сборнике.
+train-055	ru	neutral	В выборку вошли 200 участников.
+train-056	ru	neutral	Какое программное обеспечение использовали при расчёте?
+train-057	ru	neutral	На рисунке показана зависимость двух переменных.
+train-058	ru	neutral	Исследование посвящено обработке текстовых документов.
+train-059	ru	neutral	В качестве базовой линии использована линейная модель.
+train-060	ru	neutral	Ссылка на набор данных приведена в примечании.
+train-061	ru	neutral	Как авторы определяют понятие воспроизводимости?
+train-062	ru	neutral	Второй эксперимент проводился с другой конфигурацией.
+train-063	ru	neutral	Параметры оптимизации перечислены в разделе 3.
+train-064	ru	neutral	Публикация содержит описание теоретической модели.
+train-065	ru	neutral	Наблюдения разделены на две группы.
+train-066	ru	neutral	Можно ли получить версию статьи на английском языке?
+train-067	ru	neutral	Таблица включает средние значения и стандартные отклонения.
+train-068	ru	neutral	В эксперименте применяли перекрёстную проверку.
+train-069	ru	neutral	Где опубликован протокол регистрации гипотезы?
+train-070	ru	neutral	В работе использована выборка текстов на двух языках.
+train-071	ru	neutral	Авторы сравнили измерения до и после обработки.
+train-072	ru	neutral	В библиографии указаны исследования 2020–2025 годов.
+train-073	en	positive	The authors provide a convincing account of how the controls were selected.
+train-074	en	positive	Excellent explanation of the experimental procedure.
+train-075	en	positive	This is a useful contribution to the ongoing discussion.
+train-076	en	positive	The analysis is rigorous and the methods are transparent.
+train-077	en	positive	A strong case is made for the proposed hypothesis.
+train-078	en	positive	Good overview of the existing literature.
+train-079	en	positive	The independent validation makes the findings credible.
+train-080	en	positive	The paper presents an important advance in this area.
+train-081	en	positive	The figures are clear and help interpret the results.
+train-082	en	positive	The reproducible protocol is a valuable resource.
+train-083	en	positive	I appreciate the careful treatment of possible bias.
+train-084	en	positive	The robustness checks make the conclusions reliable.
+train-085	en	positive	The method is effective across several experimental settings.
+train-086	en	positive	A novel approach to a longstanding research question.
+train-087	en	positive	The comparison with competing methods is especially helpful.
+train-088	en	positive	Thank you for sharing the data and implementation.
+train-089	en	positive	This is an elegant solution worth exploring further.
+train-090	en	positive	The selected metrics give a meaningful picture of performance.
+train-091	en	positive	The conclusions are well supported by the evidence.
+train-092	en	positive	The discussion of limitations is thoughtful and balanced.
+train-093	en	positive	It is impressive that earlier findings were replicated.
+train-094	en	positive	This paper will be a good reference for our group.
+train-095	en	positive	I find the argument persuasive throughout.
+train-096	en	positive	The quality of the analysis deserves recognition.
+train-097	en	negative	The weak design makes the reported result difficult to reproduce.
+train-098	en	negative	There is an error in the reported confidence intervals.
+train-099	en	negative	The poor choice of control group undermines the conclusion.
+train-100	en	negative	The sample is insufficient for such broad claims.
+train-101	en	negative	The evidence for the proposed explanation is unconvincing.
+train-102	en	negative	The experimental procedure is unclear and several steps are missing.
+train-103	en	negative	The authors draw a wrong conclusion from the statistical test.
+train-104	en	negative	Data leakage leads to overstated performance.
+train-105	en	negative	The participant selection method is questionable.
+train-106	en	negative	Unfortunately, the released code does not reproduce the experiment.
+train-107	en	negative	The exclusion criteria are missing from the methods section.
+train-108	en	negative	The comparison with the baseline is incorrect.
+train-109	en	negative	The tables are inconsistent with the stated findings.
+train-110	en	negative	Incomplete feature descriptions prevent independent validation.
+train-111	en	negative	The statistical justification is inadequate.
+train-112	en	negative	I am disappointed by the absence of an external evaluation.
+train-113	en	negative	There are inaccurate values in the supplementary material.
+train-114	en	negative	The metric is misleading for the phenomenon being measured.
+train-115	en	negative	I disagree with the interpretation of these coefficients.
+train-116	en	negative	The additional plots do not address the flawed reasoning.
+train-117	en	negative	The method fails to achieve the promised gain.
+train-118	en	negative	The central hypothesis is poorly justified.
+train-119	en	negative	The analysis overlooks a major confounding variable.
+train-120	en	negative	The stated improvement is unsupported by the experiment.
+train-121	en	neutral	The paper examines three classification approaches.
+train-122	en	neutral	Data were collected between January and March.
+train-123	en	neutral	Where can the supplementary observations be downloaded?
+train-124	en	neutral	The authors applied a regression model.
+train-125	en	neutral	The appendix lists the experimental parameters.
+train-126	en	neutral	The manuscript appears in a conference proceedings volume.
+train-127	en	neutral	The sample contains two hundred participants.
+train-128	en	neutral	Which software package was used for the calculation?
+train-129	en	neutral	The figure shows a relationship between two variables.
+train-130	en	neutral	The study concerns the processing of written documents.
+train-131	en	neutral	A linear model serves as the baseline.
+train-132	en	neutral	The dataset link is given in a footnote.
+train-133	en	neutral	How do the authors define reproducibility?
+train-134	en	neutral	The second experiment used another configuration.
+train-135	en	neutral	The optimization settings appear in section three.
+train-136	en	neutral	The publication describes a theoretical framework.
+train-137	en	neutral	The observations are divided into two groups.
+train-138	en	neutral	Is an English translation of the article available?
+train-139	en	neutral	The table reports means and standard deviations.
+train-140	en	neutral	Cross-validation was used during the experiment.
+train-141	en	neutral	Where is the preregistered protocol available?
+train-142	en	neutral	The corpus contains texts in two languages.
+train-143	en	neutral	Measurements were compared before and after processing.
+train-144	en	neutral	The reference list includes studies published after 2020.

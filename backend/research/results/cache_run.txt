@@ -1,0 +1,41 @@
+{
+  "redis": "6.2.14",
+  "rows": {
+    "local": 1200,
+    "external": 300
+  },
+  "results": {
+    "cold": {
+      "n": 100,
+      "median": 57.209582,
+      "mean": 74.71332212,
+      "p95": 135.847557,
+      "min": 42.875209,
+      "max": 154.125579
+    },
+    "warm": {
+      "n": 100,
+      "median": 2.6102995,
+      "mean": 2.7736144,
+      "p95": 3.911179,
+      "min": 2.086462,
+      "max": 6.670207
+    }
+  },
+  "sql_counts": {
+    "cold": [
+      5
+    ],
+    "warm": [
+      0
+    ]
+  },
+  "invalidated": {
+    "old": "0",
+    "new": "1",
+    "before": 1500,
+    "after": 1499
+  },
+  "sqlite": "3.55.0",
+  "analytics_cache_ttl": 60
+}

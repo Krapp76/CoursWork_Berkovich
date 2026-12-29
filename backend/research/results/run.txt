@@ -1,0 +1,4 @@
+lexicon          accuracy=0.3750 macro_F1=0.2510 median=2.76 us p95=4.00 us
+context_lexicon  accuracy=0.6944 macro_F1=0.6979 median=7.95 us p95=13.13 us
+tfidf            accuracy=0.6528 macro_F1=0.6545 median=929.87 us p95=1409.71 us
+Model fit: 125.7 ms; 9692 features; results: /workspace/scratch/5ed2be7c823b/revision_work/project/backend/research/results

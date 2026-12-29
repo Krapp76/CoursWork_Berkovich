@@ -1,0 +1,16 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> scientific-reviews-frontend@2.0.0 test
+> vitest run src
+
+
+ RUN  v2.1.9 /workspace/scratch/5ed2be7c823b/revision_work/project/frontend
+
+ ✓ src/api.test.ts (2 tests) 2ms
+ ✓ src/components/ReviewForm.test.tsx (1 test) 248ms
+
+ Test Files  2 passed (2)
+      Tests  3 passed (3)
+   Start at  16:34:28
+   Duration  2.24s (transform 90ms, setup 0ms, collect 1.30s, tests 250ms, environment 553ms, prepare 151ms)
+

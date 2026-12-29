@@ -1,0 +1,15 @@
+{
+  "openalex": {
+    "status": "ok",
+    "doi_found": true,
+    "search_count": 1
+  },
+  "hackernews": {
+    "status": "ok",
+    "normalized_comment_count": 90
+  },
+  "reddit": {
+    "status": "not_attempted",
+    "reason": "requires approved API credentials"
+  }
+}

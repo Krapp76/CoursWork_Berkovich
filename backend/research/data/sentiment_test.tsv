@@ -1,0 +1,73 @@
+id	language	label	text
+test-001	ru	positive	Результаты выглядят надёжными даже при изменении параметров.
+test-002	ru	positive	Хотя выборка небольшая, выводы очень убедительные.
+test-003	ru	positive	Авторы не допустили ошибок при расчёте показателей.
+test-004	ru	positive	Метод не кажется слабым при проверке на новых данных.
+test-005	ru	positive	Читателю легче разобраться благодаря прозрачному описанию.
+test-006	ru	positive	Наконец появилось исследование, которое можно повторить без догадок.
+test-007	ru	positive	Хорошо, что приведено независимое подтверждение эффекта.
+test-008	ru	positive	Радует, насколько аккуратно оформлены исходные материалы.
+test-009	ru	positive	Идея не только интересная, но и полезная для практики.
+test-010	ru	positive	В целом я доволен качеством представленных доказательств.
+test-011	ru	positive	Статья заслуживает внимания специалистов.
+test-012	ru	positive	В этом подходе есть заметные преимущества перед альтернативами.
+test-013	ru	negative	Неубедительные выводы расходятся с исходными измерениями.
+test-014	ru	negative	Идея интересная, но результаты совершенно ненадёжные.
+test-015	ru	negative	Метод не выглядит убедительным после повторной проверки.
+test-016	ru	negative	Хороший замысел, однако в расчёте обнаружены существенные ошибки.
+test-017	ru	negative	Раздел с экспериментом не даёт возможности проверить заявленный эффект.
+test-018	ru	negative	Авторы напрасно приписывают различия действию одного фактора.
+test-019	ru	negative	Отрицательный контроль не проведён, интерпретация сомнительна.
+test-020	ru	negative	Я не вижу полезного подтверждения сделанных выводов.
+test-021	ru	negative	Нельзя назвать этот анализ качественным.
+test-022	ru	negative	К сожалению, из таблицы нельзя восстановить исходные числа.
+test-023	ru	negative	Описанный подход требует серьёзной переработки.
+test-024	ru	negative	Рассуждение выглядит привлекательно, но логика доказательства неверна.
+test-025	ru	neutral	Работа включает анализ данных за пять лет.
+test-026	ru	neutral	Что обозначено символом sigma в формуле?
+test-027	ru	neutral	Авторы приводят отрицательные значения коэффициента.
+test-028	ru	neutral	В обсуждении упоминается предыдущий эксперимент.
+test-029	ru	neutral	На странице 6 показана схема измерительного прибора.
+test-030	ru	neutral	Какой период использовали для проверки прогноза?
+test-031	ru	neutral	В таблице указано число ошибок каждого алгоритма.
+test-032	ru	neutral	Публикация доступна через DOI.
+test-033	ru	neutral	В статье сформулирована задача построения модели.
+test-034	ru	neutral	Предложенный способ полезный, но слабый в некоторых режимах.
+test-035	ru	neutral	В эксперименте сравнивались записи с положительными и отрицательными метками.
+test-036	ru	neutral	Речь идёт о версии набора данных от 2024 года.
+test-037	en	positive	The findings remain robust when the settings are varied.
+test-038	en	positive	Although the sample is small, the evidence is convincing.
+test-039	en	positive	There are no obvious errors in the calculation.
+test-040	en	positive	The approach is not weak when evaluated on new data.
+test-041	en	positive	The transparent workflow makes the study easy to audit.
+test-042	en	positive	At last there is a protocol that another laboratory can actually follow.
+test-043	en	positive	It is good to see an independent replication of the effect.
+test-044	en	positive	The supplementary materials are presented with admirable care.
+test-045	en	positive	The method is not only novel but also useful in practice.
+test-046	en	positive	Overall I am pleased with the quality of the evidence.
+test-047	en	positive	This work merits serious attention from researchers.
+test-048	en	positive	The approach offers advantages over the alternatives.
+test-049	en	negative	Unreliable results contradict the underlying measurements.
+test-050	en	negative	The idea is useful but the evidence is extremely weak.
+test-051	en	negative	The argument is not convincing after the additional experiment.
+test-052	en	negative	A promising question, however the statistical calculations contain errors.
+test-053	en	negative	The methods section does not allow anyone to verify the claimed effect.
+test-054	en	negative	The interpretation attributes differences to a single cause without justification.
+test-055	en	negative	The negative control was omitted, making the reasoning dubious.
+test-056	en	negative	I see no useful evidence for the main conclusion.
+test-057	en	negative	The analysis cannot be called rigorous.
+test-058	en	negative	Unfortunately, the original numbers cannot be recovered from the table.
+test-059	en	negative	The procedure needs substantial revision before it can be used.
+test-060	en	negative	The explanation sounds appealing but the underlying argument is wrong.
+test-061	en	neutral	The study covers measurements collected over five years.
+test-062	en	neutral	What does the symbol sigma denote in the equation?
+test-063	en	neutral	The authors report negative coefficient values.
+test-064	en	neutral	The discussion refers to an earlier experiment.
+test-065	en	neutral	Page six shows a diagram of the measuring instrument.
+test-066	en	neutral	Which interval was used to evaluate the forecast?
+test-067	en	neutral	The table lists the number of errors for each algorithm.
+test-068	en	neutral	The publication can be accessed using its DOI.
+test-069	en	neutral	The paper formulates a model construction problem.
+test-070	en	neutral	The method is useful but has weak performance in some settings.
+test-071	en	neutral	The experiment compares records with positive and negative labels.
+test-072	en	neutral	The dataset version is dated 2024.
